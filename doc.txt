@@ -1,0 +1,9 @@
+Task: Reverse Engineer and Solve API Hashing Challenge
+
+Objective: Using Ghidra, analyze the ApiHashCrackme.exe program and solve the following:
+
+Identify which API functions the executable is trying to resolve dynamically using the hashed names. You will need to reverse the hash process and match the hashes to known API names from advapi32.dll.
+
+Reconstruct the correct input string (param_1) that will cause all GetProcAddress calls to resolve successfully. This input will correspond to the API names in the correct order, based on the hashes.
+
+Understand the purpose of the hashing mechanism: Why do you think the program uses dynamic resolution through hashes instead of importing the functions directly? Provide a brief explanation based on your findings.
